@@ -1,0 +1,6 @@
+{
+  "name": "Veyra",
+  "description": "Fast, lightweight, battery-friendly offline audio and video player powered by unified Jetpack Media3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

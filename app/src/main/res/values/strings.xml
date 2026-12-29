@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Veyra</string>
+    <string name="tagline">Fast, lightweight, offline-first media player</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_scan_device">Scan Device</string>
+    <string name="action_pick_files">Pick Files</string>
+    <string name="action_pick_folder">Pick Folder</string>
+    <string name="action_rescan">Rescan</string>
+    <string name="action_shuffle_all">Shuffle All</string>
+    <string name="action_play_all">Play All</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_back">Back</string>
+    <string name="now_playing">NOW PLAYING</string>
+    <string name="continue_watching">Continue Watching</string>
+    <string name="recently_played">Recently Played</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="empty_library_title">Your library is empty</string>
+    <string name="empty_library_subtitle">Scan your device for offline audio and video files, or pick files and folders directly.</string>
+    <string name="empty_library_tip">Tip: If Android blocks a folder (e.g. Downloads) for privacy, use Pick Files to select audio or video files directly.</string>
+    <string name="search_placeholder">Search songs, videos, artists, albums...</string>
+</resources>
